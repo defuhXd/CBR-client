@@ -13,7 +13,7 @@ const schema = new mongoose.Schema<HistoryDoc>(
   {
     clientId: { type: String, required: true, index: true },
     ip: { type: String, required: true },
-    timestamp: { type: Date, required: true, index: true },
+    timestamp: { type: Date, required: true },
     rates: { type: Object, required: true }
   },
   { versionKey: false }

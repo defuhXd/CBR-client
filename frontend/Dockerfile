@@ -1,9 +1,9 @@
 FROM node:20-alpine AS deps
 WORKDIR /app
+# Use node-modules linker so dependencies are materialized on disk
+ENV YARN_NODE_LINKER=node-modules
 
-COPY package.json yarn.lock .yarnrc.yml ./
-COPY .yarn .yarn
-
+COPY package.json yarn.lock ./
 COPY backend/package.json backend/tsconfig.json ./backend/
 COPY frontend/package.json frontend/tsconfig.json frontend/tsconfig.app.json frontend/tsconfig.node.json ./frontend/
 
@@ -11,6 +11,7 @@ RUN corepack enable && yarn install --immutable
 
 FROM node:20-alpine AS build
 WORKDIR /app
+ENV YARN_NODE_LINKER=node-modules
 COPY --from=deps /app /app
 COPY frontend ./frontend
 
