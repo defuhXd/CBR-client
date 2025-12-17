@@ -1,0 +1,18 @@
+@use "../abstracts" as *;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: $bg;
+  color: $text;
+}
+
+* {
+  box-sizing: border-box;
+}

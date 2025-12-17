@@ -1,0 +1,36 @@
+# Root
+node_modules
+dist
+coverage
+.DS_Store
+*.log
+.env
+
+# Yarn Berry
+/.yarn/cache
+/.yarn/unplugged
+/.yarn/build-state.yml
+/.yarn/install-state.gz
+/.yarn/sdks
+/.yarn/patches
+/.yarn/plugins
+/.yarn/releases
+/.yarn/versions
+.pnp.*
+
+# Backend
+backend/.env
+backend/dist
+backend/node_modules
+backend/.env.local
+
+# Frontend
+frontend/node_modules
+frontend/dist
+frontend/.vscode
+frontend/.env.local
+frontend/.env
+
+# IDE
+.idea
+.vscode

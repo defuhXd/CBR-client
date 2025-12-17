@@ -1,0 +1,16 @@
+{
+  "name": "cbr-client",
+  "private": true,
+  "packageManager": "yarn@4.12.0",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "yarn workspace backend dev",
+    "dev:frontend": "yarn workspace frontend dev",
+    "build": "yarn workspaces foreach run build",
+    "lint": "yarn workspaces foreach run lint",
+    "start": "yarn workspace backend start"
+  }
+}

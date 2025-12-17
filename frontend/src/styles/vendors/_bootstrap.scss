@@ -1,0 +1,22 @@
+@use "../abstracts" as *;
+
+@use "bootstrap/scss/bootstrap" with (
+  $body-bg: $bg,
+  $body-color: $text,
+
+  $primary: $teal,
+
+  $border-radius: $radius,
+
+  $card-bg: $surface,
+  $card-border-color: rgba(20, 184, 166, 0.30),
+
+  $input-bg: $surface-2,
+  $input-color: $text,
+  $input-border-color: rgba(20, 184, 166, 0.35),
+
+  $form-select-bg: $surface-2,
+  $form-select-color: $text,
+
+  $table-color: $text
+);
